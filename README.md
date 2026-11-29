@@ -20,4 +20,7 @@ Python · JavaScript · React · Vite · Telegram Bot API
 
 ## Contact
 
-Open to freelance projects and job opportunities. Reach me through my portfolio site: [aymen-ahmed1.vercel.app](https://aymen-ahmed1.vercel.app/)
+Open to freelance projects and job opportunities.
+
+- Portfolio: [aymen-ahmed1.vercel.app](https://aymen-ahmed1.vercel.app/)
+- LinkedIn: [linkedin.com/in/aymen-ahmed-274a17416](https://www.linkedin.com/in/aymen-ahmed-274a17416/)
